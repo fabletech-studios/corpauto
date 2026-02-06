@@ -1,0 +1,7 @@
+{
+  "name": "CorpAuto - Premium Pre-Owned Vehicles",
+  "description": "An immersive, high-end web experience for CorpAuto in Cleveland, GA, featuring a dark/light hybrid scroll rhythm and real vehicle inventory.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
